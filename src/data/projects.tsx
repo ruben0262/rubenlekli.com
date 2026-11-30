@@ -47,11 +47,12 @@ const MoriohLogo = (
   </svg>
 )
 
-const LiquidityLogo = (
+const ScoutLogo = (
   <svg viewBox="0 0 48 48" width="40" height="40" {...stroke} aria-hidden="true">
-    <path d="M6 38l10-12 8 6 12-18" />
-    <circle cx="36" cy="14" r="3" />
-    <path d="M6 44h36" />
+    <circle cx="24" cy="24" r="17" />
+    <circle cx="24" cy="24" r="10" opacity="0.5" />
+    <path d="M24 24L36 12" />
+    <circle cx="31" cy="30" r="2.2" fill="currentColor" stroke="none" />
   </svg>
 )
 
@@ -85,14 +86,14 @@ export const projects: Project[] = [
     logo: FlowSolutionsLogo,
   },
   {
-    name: 'LeadOps',
-    role: 'Lead Developer',
+    name: 'Mahoraga',
+    role: 'Designer & Developer',
     description:
-      'Lead qualification system for teams handling inbound messages across too many channels. It runs AI conversations across WhatsApp, Instagram, Messenger, Discord, Telegram, and Gmail, then keeps the sales team updated in real time from a Go backend.',
-    tags: ['Go', 'AI agents', 'Multi-channel', 'Real-time'],
-    href: 'https://leadops.flow-solutions.xyz',
-    linkLabel: 'leadops.flow-solutions.xyz',
-    logo: LeadOpsLogo,
+      'Job search that runs itself. Mahoraga reads LinkedIn, job boards, and company career pages, scores every new posting out of 10 for fit, and alerts you the moment a match goes live. Each role gets a CV and cover letter written for it, so you can apply in the first week, while hiring is still open.',
+    tags: ['Data pipeline', 'Job matching', 'AI CVs', 'Alerts'],
+    href: 'https://mahoraga.cc',
+    linkLabel: 'mahoraga.cc',
+    logo: PipelineLogo,
   },
   {
     name: 'Morioh Backtesting',
@@ -105,24 +106,24 @@ export const projects: Project[] = [
     logo: MoriohLogo,
   },
   {
-    name: 'Global Liquidity Research',
-    role: 'Independent Researcher',
-    description:
-      'Published quantitative research on the relationship between global liquidity, Bitcoin, and Gold using VAR models, Granger causality, and impulse response analysis. The work drew responses from institutional quants, CIOs, and prop traders on LinkedIn.',
-    tags: ['Quant research', 'VAR models', 'Macro'],
-    href: 'https://www.linkedin.com/in/ruben-lekli-qnt123/',
-    linkLabel: 'Read on LinkedIn',
-    logo: LiquidityLogo,
-  },
-  {
-    name: 'Mahoraga',
+    name: 'Scout',
     role: 'Designer & Developer',
     description:
-      'Self-hosted job-search radar built around an automated data pipeline and ML classifier. It watches job sources, dedups and scores new roles, sends the strongest matches to Telegram, and builds ATS-ready CVs from tested, prompt-engineered workflows.',
-    tags: ['Automated data pipeline', 'ML classifier', 'Docker', 'Telegram'],
-    href: 'https://mahoraga.rubenlekli.com',
-    linkLabel: 'Try Mahoraga',
-    logo: PipelineLogo,
+      'Alerts for second-hand finds. Save a Vinted or eBay search and Scout keeps checking it, then sends new matches in the app, by email, or on Telegram, so the good listings reach you before someone else refreshes the page.',
+    tags: ['Marketplace monitoring', 'Alerts', 'Telegram'],
+    href: 'https://scout.rubenlekli.com',
+    linkLabel: 'Try Scout',
+    logo: ScoutLogo,
+  },
+  {
+    name: 'LeadOps',
+    role: 'Lead Developer',
+    description:
+      'Lead qualification system for teams handling inbound messages across too many channels. It runs AI conversations across WhatsApp, Instagram, Messenger, Discord, Telegram, and Gmail, then keeps the sales team updated in real time from a Go backend.',
+    tags: ['Go', 'AI agents', 'Multi-channel', 'Real-time'],
+    href: 'https://leadops.flow-solutions.xyz',
+    linkLabel: 'leadops.flow-solutions.xyz',
+    logo: LeadOpsLogo,
   },
   {
     name: 'Quantitative Investing System',

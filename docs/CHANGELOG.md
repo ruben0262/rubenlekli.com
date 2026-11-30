@@ -2,6 +2,16 @@
 
 Newest first. Format: what / where / why.
 
+## 2026-11-30 — Project lineup: Mahoraga moves to mahoraga.cc, Scout replaces Global Liquidity Research; About goes first person
+
+`src/data/projects.tsx`:
+- Mahoraga now links `https://mahoraga.cc` (its new domain; link label shows the domain). Description and tags rewritten to match the live product (job search that reads LinkedIn, job boards and career pages, scores postings for fit, alerts instantly, writes a CV and cover letter per role) instead of the old self-hosted-radar framing.
+- New Scout card (`https://scout.rubenlekli.com`, "Try Scout"): Vinted/eBay saved-search alerts via app, email or Telegram. New radar-style `ScoutLogo`.
+- Removed Global Liquidity Research and its `LiquidityLogo`.
+- Order is now FlowSolutions, Mahoraga, Morioh Backtesting, Scout, LeadOps, Quantitative Investing System (still six cards, so the folder sequence timing is unchanged).
+
+`src/components/About.tsx`: the three About paragraphs now read in first person ("I turn...", "AI tools are part of how my work gets done; I mostly use them..."). Same facts, a few words changed so it reads like a personal About section. The card front still avoids "I".
+
 ## 2026-09-16 — Mobile performance, pacing rebalance, responsive sizing
 
 Ruben: the site felt laggy overall on mobile, and the card flip / folder reveal were "too fast, not right pacing or sizes". Measured with a CPU-throttled (4x) headless Chrome trace scrolling the whole page at 390x844, comparing the previous build against this one over 5 runs each.

@@ -25,26 +25,26 @@ export default function About() {
         <FadeUp delay={0.2}>
           <div className="space-y-5 leading-relaxed text-mist">
             <p>
-              Turning non-technical client requirements, messy product ideas, and real
-              engineering constraints into production systems. Scope and priority decisions 
-              happen early, and stay firm under pressure: what ships first, what gets cut, 
-              and what risks breaking if the timeline shrinks. Most
-              projects get built with clients, founders, or team leads who need
+              I turn non-technical client requirements, messy product ideas, and real
+              engineering constraints into production systems. I make scope and priority
+              decisions early and keep them firm under pressure: what ships first, what
+              gets cut, and what risks breaking if the timeline shrinks. Most of my
+              projects are built with clients, founders, or team leads who need
               AI-powered applications, workflow infrastructure, data pipelines,
               internal tools, new products, or optimizations to existing systems.
             </p>
-            <p> 
-              Quant dev is part of the same engineering work, with more finance, 
-              mathematics, statistics, and optimization in the loop. In practice, that's building research,
-              backtesting, portfolio, and robustness tooling to test market ideas
-              properly, for client work and for strategies traded independently.
+            <p>
+              For me, quant dev is part of the same engineering work, with more finance,
+              mathematics, statistics, and optimization in the loop. In practice, I build
+              research, backtesting, portfolio, and robustness tooling to test market ideas
+              properly, for client work and for strategies I trade independently.
             </p>
             <p>
-              AI tools are part of how the work gets done; mostly used for 
-              speed and to sketch out scaffolding. Output correctness remains under careful 
-              review, ensured by the test harness, the criteria, and a strong oracle, to spot
-              any errors that may slip through. The work still has to be structured 
-              clearly, reviewed properly, and maintained like any other production system.
+              AI tools are part of how my work gets done; I mostly use them for speed
+              and to sketch out scaffolding. I review output carefully, backed by the
+              test harness, the criteria, and a strong oracle, to spot any errors that
+              may slip through. The work still has to be structured clearly, reviewed
+              properly, and maintained like any other production system.
             </p>
 
             <StealThisSite />

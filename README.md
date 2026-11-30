@@ -1,6 +1,6 @@
 # rubenlekli.com
 
-Personal portfolio landing page for Ruben Lekli. Black-and-white single page with scroll-triggered animations: hero, skills marquee, about, project cards (FlowSolutions, LeadOps, quant research, trading systems, data pipeline), and contact.
+Personal portfolio landing page for Ruben Lekli. Black-and-white single page with scroll-triggered animations: hero, skills marquee, about, project cards (FlowSolutions, Mahoraga, Morioh Backtesting, Scout, LeadOps, quant investing system), and contact.
 
 **Stack:** Vite · React · TypeScript · Tailwind CSS v4 · Motion (framer-motion successor)
 
