@@ -8,9 +8,16 @@ const contactRows = [
 ]
 
 const cardFaceClass =
-  'absolute inset-0 flex flex-col justify-between overflow-hidden rounded-3xl border border-white/15 p-8 sm:p-10 ' +
+  'absolute inset-0 flex flex-col justify-between overflow-hidden rounded-2xl border border-white/15 p-[5vw] md:rounded-3xl md:p-10 ' +
   '[backface-visibility:hidden] bg-[linear-gradient(145deg,#161616_0%,#0b0b0b_55%,#131313_100%)] ' +
   'shadow-[0_20px_45px_-25px_rgba(0,0,0,0.9)]'
+
+// The card keeps its 8:5 business-card shape at every width. Below md it is 86vw
+// wide, so type and spacing there are in vw and the card scales like a real card
+// instead of growing tall; from md up it uses the fixed desktop sizes. The clamp
+// minimums sit at the 280px (folded phone) size so nothing clips on tiny screens.
+const cardSmallText = 'text-[clamp(7px,2.6vw,12px)] md:text-xs'
+const cardMonogram = 'font-serif text-[clamp(11px,4vw,18px)] leading-none tracking-tight text-paper/80 md:text-lg md:leading-7'
 
 export default function HeroCard() {
   const containerRef = useRef<HTMLElement>(null)
@@ -47,28 +54,28 @@ export default function HeroCard() {
         >
           <motion.div
             style={{ rotateY, transformStyle: 'preserve-3d' }}
-            className="relative aspect-[3/4] w-full sm:aspect-[8/5]"
+            className="relative aspect-[8/5] w-full"
           >
             {/* ── Front face ─────────────────────── */}
             <div className={cardFaceClass}>
               <div className="flex items-start justify-between">
-                <span className="text-xs uppercase tracking-[0.35em] text-mist">Calling Card</span>
-                <span className="font-serif text-lg tracking-tight text-paper/80">RL</span>
+                <span className={`${cardSmallText} uppercase tracking-[0.35em] text-mist`}>Calling Card</span>
+                <span className={cardMonogram}>RL</span>
               </div>
 
               <div>
-                <p className="mb-4 text-[11px] uppercase tracking-[0.3em] text-mist sm:text-xs">
+                <p className="mb-[1.5vw] text-[clamp(6px,2.3vw,12px)] uppercase tracking-[0.2em] text-mist md:mb-4 md:text-xs md:tracking-[0.3em]">
                   AI Software Engineer · Quant Developer
                 </p>
-                <h1 className="text-4xl font-semibold tracking-tight sm:text-6xl">Ruben Lekli</h1>
-                <p className="mt-4 max-w-md text-sm leading-relaxed text-mist sm:text-base">
+                <h1 className="text-[clamp(19px,6.8vw,60px)] font-semibold leading-[1.1] tracking-tight md:text-6xl md:leading-none">Ruben Lekli</h1>
+                <p className="mt-[1.5vw] max-w-md text-[clamp(7.5px,2.75vw,16px)] leading-snug text-mist md:mt-4 md:text-base md:leading-relaxed">
                   For over half a decade, building, managing, and maintaining
                   production software, from AI-powered applications and workflow
                   infrastructure to data pipelines and quant-dev tools.
                 </p>
               </div>
 
-              <div className="flex items-center justify-between text-xs text-mist">
+              <div className={`flex items-center justify-between ${cardSmallText} text-mist`}>
                 <span>rubenlekli.com</span>
                 {/* <span className="flex items-center gap-2">
                   <span className="relative flex h-2 w-2">
@@ -90,23 +97,23 @@ export default function HeroCard() {
             {/* ── Back face ──────────────────────── */}
             <div className={cardFaceClass} style={{ transform: 'rotateY(180deg)' }}>
               <div className="flex items-start justify-between">
-                <span className="text-xs uppercase tracking-[0.35em] text-mist">Contact</span>
-                <span className="font-serif text-lg tracking-tight text-paper/80">RL</span>
+                <span className={`${cardSmallText} uppercase tracking-[0.35em] text-mist`}>Contact</span>
+                <span className={cardMonogram}>RL</span>
               </div>
 
-              <ul className="space-y-3 sm:space-y-4">
+              <ul className="space-y-[2.5vw] md:space-y-4">
                 {contactRows.map((row) => (
                   <li key={row.label}>
                     <a
                       href={row.href}
                       target={row.href.startsWith('mailto') ? undefined : '_blank'}
                       rel="noreferrer"
-                      className="group flex items-baseline justify-between gap-4 border-b border-white/10 pb-2"
+                      className="group flex items-baseline justify-between gap-4 border-b border-white/10 pb-[1.5vw] md:pb-2"
                     >
-                      <span className="text-[11px] uppercase tracking-[0.25em] text-mist">
+                      <span className="text-[clamp(6.5px,2.4vw,11px)] uppercase tracking-[0.25em] text-mist md:text-[11px]">
                         {row.label}
                       </span>
-                      <span className="truncate text-sm text-paper/90 transition-colors group-hover:text-paper sm:text-base">
+                      <span className="truncate text-[clamp(9.5px,3.4vw,16px)] text-paper/90 transition-colors group-hover:text-paper md:text-base">
                         {row.value} ↗
                       </span>
                     </a>
@@ -114,7 +121,7 @@ export default function HeroCard() {
                 ))}
               </ul>
 
-              <div className="flex items-center justify-between text-xs text-mist">
+              <div className={`flex items-center justify-between ${cardSmallText} text-mist`}>
                 <span className="flex items-center gap-2">
                   <span className="relative flex h-2 w-2">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400/60" />

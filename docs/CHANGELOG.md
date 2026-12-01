@@ -2,6 +2,15 @@
 
 Newest first. Format: what / where / why.
 
+## 2026-12-01 — Hero card keeps its business-card shape on mobile
+
+Ruben: below 640px the card turned into a big portrait slab (aspect 3:4, 333×445 at 390px, 548×731 at 639px) instead of looking like a card.
+
+`src/components/HeroCard.tsx`:
+- The card is `aspect-[8/5]` at every width (the `aspect-[3/4]` mobile override is gone).
+- Below `md` (768px) the card's padding, type and spacing are in `vw` (`clamp()` with a cap at the desktop size), so the card scales down like a real card and keeps the same layout. The minimums sit at the 280px (folded phone) size, so nothing clips from 280px up. Measured with no overflow at 280, 320, 360, 375, 390, 430, 639, 640, 767, 768, 820 and 1440.
+- The switch to the fixed desktop sizes moved from `sm` to `md`: at 640–767px the desktop sizes overflowed the 8:5 card by about 9px (the footer ran into the paragraph). From `md` up the card is unchanged.
+
 ## 2026-11-30 — Project lineup: Mahoraga moves to mahoraga.cc, Scout replaces Global Liquidity Research; About goes first person
 
 `src/data/projects.tsx`:
